@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Gelora Dana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 flex items-center justify-center min-h-screen px-4">
+    <div class="bg-white w-full max-w-sm rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+        <div class="bg-blue-600 p-8 text-center text-white">
+            <h1 class="text-3xl font-bold italic tracking-tighter">GELORA DANA</h1>
+            <p class="text-sm opacity-80 mt-2">Pintu Investasi Masa Depan</p>
+        </div>
+        <div class="p-8">
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-1">Nomor HP / Email</label>
+                    <input type="text" id="user" placeholder="Contoh: 0812345678" class="w-full border-b-2 border-gray-100 focus:border-blue-600 outline-none py-2 transition text-sm">
+                </div>
+                <div>
+                    <label class="block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-1">Password</label>
+                    <input type="password" id="pass" placeholder="******" class="w-full border-b-2 border-gray-100 focus:border-blue-600 outline-none py-2 transition text-sm">
+                </div>
+                <button onclick="prosesLogin()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl shadow-lg transition mt-4">
+                    MASUK SEKARANG
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function prosesLogin() {
+            const user = document.getElementById('user').value;
+            const pass = document.getElementById('pass').value;
+
+            if(user === "" || pass === "") {
+                alert("Silakan masukkan akun anda!");
+            } else {
+                // Berpindah ke file dashboard.html
+                window.location.href = "dashboard.html";
+            }
+        }
+    </script>
+</body>
+</html>
+<button onclick="prosesLogin()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl shadow-lg transition mt-4">
+    
+    MASUK SEKARANG
+</button>
+
+<div class="mt-6 text-center text-sm">
+    <p class="text-gray-500">Belum punya akun?</p>
+    <a href="daftar.html" class="text-blue-600 font-bold hover:underline">DAFTAR AKUN BARU</a>
+</div>
